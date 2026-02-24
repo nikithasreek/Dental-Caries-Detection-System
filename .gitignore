@@ -1,0 +1,27 @@
+# Virtual environments
+venv311/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# YOLO outputs
+runs/
+
+# Dataset (ignore if large)
+dc_data/
+
+# Model weights (optional)
+*.pt
+*.pth
+
+# VS Code settings
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+.ipynb_checkpoints/
