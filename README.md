@@ -67,7 +67,7 @@ Used for training, validation, and testing
 
 ```bash
 git clone https://github.com/nikithasreek/Dental-Caries-Detection-System.git
-cd YOLOPROJECT
+cd Dental-Caries-Detection-System
 ```
 
 ### 2️⃣ Create Virtual Environment
